@@ -1,0 +1,23 @@
+isDone() 
+- checks whether the submitted task has completed
+-Returns a boolean value (ture or false)
+-does not wait for thet task to finish
+-true -> task completed
+
+get()
+-retrives the actual result returned by the callable task
+-if the task is still running it waits until the task completes
+-returns the actual result,such as larger , string etc,
+-block the calling thread until the result is avilable 
+
+completableFuture
+What Is CompletableFuture?
+Completable Future is a class introduced in Jaza 8 as part of the java.util.concurrent pochon It is used to perform mynchronous programming in Jova. It allows developers to execute taalcs in the background, process results when tasks are completed, combine multiple asynchronous operations, and handle exceptions.
+
+Key features:
+Executes tasks asynchronously.
+Supports result processing.
+Allows clasining multiple operations.
+Combinen results from multiple tasks.
+Frovides exception-handling mechanisms.
+Supports custom thread pools

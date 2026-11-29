@@ -1,0 +1,8 @@
+What is ExecutorService?
+ExecutorService is an interface in Java that manages the execution of asynchronous tasks.
+Key points:
+• It manages worker threads.
+• It executes submitted Runnable and Callable tasks.
+• It can reuse worker threads.
+• It provides methods such as execute(), submit() and shutdown().
+• It avoids manually creating a new Thread object for every task.

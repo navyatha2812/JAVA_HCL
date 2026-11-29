@@ -1,0 +1,5 @@
+Java Date and Time API
+1. jave provides the java.time package to handle date and times.
+2. introduced in java 8
+3. used to work with dates,times,time difference and time zones.
+4. it provides immutable and easy-to-use classes

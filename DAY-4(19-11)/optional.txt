@@ -1,0 +1,24 @@
+What is Optional?
+
+. Optional is a class introduced in Java 8.
+. It represents a value that may or may not be
+present.
+. It helps avoid unnecessary NullPointerException.
+. It provides methods to handle missing values safely.
+
+Method
+
+Optional.of ()
+
+Optional.ofNullable ()
+
+Optional.empty()
+
+cce
+
+Explanation
+Creates an Optional with a non-nul
+value.
+Creates an Optional that can contai
+null or a value.
+Creates an empty Optional object.

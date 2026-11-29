@@ -1,0 +1,25 @@
+Thread
+-A Thread in Java is a small unit of execution. It allows a program to perform multiple tasks at the same time.
+Get PRIORITY
+1-LOW PRIORITY
+5-NORM PRIORITY
+10-MAX PRIORITY
+
+can we manipulate the get priority or not?
+
+getpriority
+-getPriority() is used to get the current priority of a thread.
+
+setpriority
+-setPriority() is used to change the priority of a thread.
+
+processes vs threads
+
+processes:                       thread
+code   data   files               code          data         files
+registers   stacks                registers     registers     registers                              
+}->thread                          stacks          stacks      stacks
+                                  }->thread        }->thread     }->thread  
+
+join() is a method in Java used to make the current thread wait until another thread completes its execution.
+The start() method is used to create a new thread and begin its execution.

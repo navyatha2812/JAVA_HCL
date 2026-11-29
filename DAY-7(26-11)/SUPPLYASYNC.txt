@@ -1,0 +1,23 @@
+supplyAsync()
+-The supplyAsync() method is used to execute tasks asynchronously and return a result. It accepts a Supplier functional interface that provides a return value.
+-It returns a CompletableFuture<T>, where T represents the result type.
+-It is useful for background operations such as calculating bills, fetching data, and processing payments.
+
+CompletableFuture Chaining:
+-CompletableFuture chaining allows multiple operations to be connected and executed one after another. The result of one operation can be passed to the next operation for further processing.
+-It helps organize asynchronous tasks without manually managing each operation.
+-Common chaining methods include:
+ thenApply()
+ thenAccept()
+ thenRun()
+ 
+WHEN U SEE THE THEN IT MEANS IT PASSES THE dATA 
+
+supplyAsync()
+runAsync()
+thenapply()
+thencompose()
+thencombine()
+allof()
+anyof()
+handle()

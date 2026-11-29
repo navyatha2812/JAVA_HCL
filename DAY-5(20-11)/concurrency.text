@@ -1,0 +1,14 @@
+1.Concurrency us the ability of a program to handle multiple tasks during overlapping periods of time.
+2.it helps applications perform multiple operations efficiently.
+3.instead if waiting for one task to finish, other tasks can make progress.
+
+Sequential execution
+-tasks execute one after another in a specific order.
+-the bext task starts after the previous task finishes.
+-it may increase the total execution time when asks are independent.
+
+concurrent execution
+-multiple tasks can make progress during overlapping periods
+-tasks do not always need to wait for one another.
+-it can improve application responsiveness and resource utilization.
+
