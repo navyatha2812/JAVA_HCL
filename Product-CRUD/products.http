@@ -1,0 +1,30 @@
+
+### Add Product
+POST http://localhost:8080/products
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Laptop",
+  "price": 55000,
+  "quantity": 5
+}
+
+### Get All Products
+GET http://localhost:8080/products
+
+### Get Product By ID
+GET http://localhost:8080/products/1
+
+### Update Product
+PUT http://localhost:8080/products/1
+Content-Type: application/json
+
+{
+  "name": "Dell Laptop",
+  "price": 60000,
+  "quantity": 10
+}
+
+### Delete Product
+DELETE http://localhost:8080/products/1
