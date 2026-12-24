@@ -1,0 +1,14 @@
+
+### Add Product
+POST http://localhost:8080/products
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Laptop",
+  "price": 55000,
+  "quantity": 5
+}
+
+### Get All Products
+GET http://localhost:8080/products
